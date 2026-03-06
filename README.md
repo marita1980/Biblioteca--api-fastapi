@@ -153,3 +153,6 @@ Proyecto desarrollado como práctica profesional para aprendizaje de:
 - APIs REST
 - PostgreSQL
 - Seguridad con RLS
+
+
+METODO
